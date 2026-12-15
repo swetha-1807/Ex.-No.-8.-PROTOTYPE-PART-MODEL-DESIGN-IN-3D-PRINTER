@@ -1,6 +1,7 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 11:12:2026
+
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -47,8 +48,20 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="850" height="597" alt="image" src="https://github.com/user-attachments/assets/be0b6bd1-95fe-442e-8b2c-4c1c92441386" />
+
+<img width="853" height="553" alt="image" src="https://github.com/user-attachments/assets/81b967c4-3d34-4386-bba8-07907a308a49" />
+
+<img width="851" height="567" alt="image" src="https://github.com/user-attachments/assets/fce40ccd-ac36-4351-a1ce-d2009f0f534e" />
+
+<img width="845" height="572" alt="image" src="https://github.com/user-attachments/assets/a1010071-f933-4eef-82f9-dd5f73abad64" />
+
+<img width="722" height="636" alt="image" src="https://github.com/user-attachments/assets/67f0376d-d981-469b-89d8-b2e2f7a48b39" />
+
+<img width="862" height="675" alt="image" src="https://github.com/user-attachments/assets/8f0085e1-276a-4a99-887b-4b61ef39abc3" />
+
+### Name: SWETHA K
+### Register Number: 212224230284
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
